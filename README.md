@@ -71,7 +71,7 @@ The analysis is orchestrated by a genuine Google ADK `LlmAgent` — not a fixed 
    - `transcribe_and_flag_dialogue` — Transcribes spoken audio and flags IP mentions using Gemini
 3. **Self-corrects via re-examination**: when detection confidence is below 0.6, the agent calls `request_closer_look` for targeted re-analysis of specific areas
 4. **Deduplicates using memory**: `query_prior_detections` checks what's already been found across the project before finalizing
-5. **Stores findings via MCP**: All detections are written to ClickHouse through the official `mcp-clickhouse` MCP server
+5. **Stores findings via MCP**: `store_detection` writes validated detections to ClickHouse through the official `mcp-clickhouse` MCP server
 6. **Risk-scores each entity**: `score_risk` classifies every detection as `low`, `medium`, or `high` risk with a rationale
 
 The tool-call sequence visibly differs across different asset types, demonstrating genuine agentic decision-making. The full tool call log (with timing) is streamed live to the frontend terminal.
