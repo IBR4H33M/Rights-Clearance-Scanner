@@ -2,7 +2,7 @@
 
 > Scan scripts, images, and video assets for third-party IP risks in minutes, not days.
 
-RightScan is an agentic AI pipeline for film and TV production teams that automatically detects brand logos, celebrity references, song titles, and copyrighted IP across uploaded production assets, scores each detection by legal risk level, and generates a structured clearance report — all powered by a genuinely orchestrated Google ADK agent.
+RightScan is an agentic AI pipeline for film and TV production teams that automatically detects brand logos, celebrity references, song titles, and copyrighted IP across uploaded production assets, scores each detection by legal risk level, and generates a structured clearance report - all powered by a genuinely orchestrated Google ADK agent.
 
 **Live Demo:** https://rights-clearance-scanner.onrender.com
 
